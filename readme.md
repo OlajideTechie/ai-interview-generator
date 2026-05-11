@@ -1,6 +1,6 @@
 # AI Interview Generator
 
-A simple interview question generator built with FastAPI and Gemini AI. The app lets a user select a job title and then generates a set of thoughtful interview questions based on that role.
+This is an interview question generator built with FastAPI and Gemini AI. The app lets a user select a job title and then generates a set of thoughtful interview questions based on that role.
 
 ## What this project does
 
