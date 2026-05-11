@@ -16,7 +16,7 @@ async def home():
 
 @app.post("/generate-questions")
 async def generate_interview_questions(payload: InterviewRequest):
-    questions = generate_questions(payload.job_title)
+    questions = await generate_questions(payload.job_title)
 
     return {
         "job_title": payload.job_title,

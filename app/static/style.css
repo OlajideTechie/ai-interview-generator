@@ -1,24 +1,130 @@
 body {
-    font-family: Arial;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
     padding: 40px;
+    margin: 0;
 }
 
 .container {
-    max-width: 700px;
-    margin: auto;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
 }
 
-input {
+h1 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    font-size: 2rem;
+    letter-spacing: -0.03em;
+}
+
+input,
+select {
     width: 100%;
-    padding: 12px;
-    margin-bottom: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #d2dce6;
+    border-radius: 14px;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #0f172a;
+    background: #ffffff;
+    box-sizing: border-box;
 }
 
 button {
-    padding: 12px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 20px;
     cursor: pointer;
+    background-color: #1d70ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #1558d5;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#loading {
+    margin-top: 10px;
+    color: #334155;
+    font-weight: 600;
 }
 
 #results {
-    margin-top: 20px;
+    margin-top: 24px;
+}
+
+.result-card,
+.error-card {
+    background: #ffffff;
+    border: 1px solid #e3e8ef;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.result-card h3,
+.error-card h3 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 1.35rem;
+}
+
+.question-list {
+    padding-left: 1.4rem;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.question-list li {
+    margin-bottom: 1rem;
+}
+
+pre {
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.7;
+}
+
+.error {
+    color: #b00020;
+    font-weight: 700;
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 20px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    button,
+    input,
+    select {
+        font-size: 0.98rem;
+    }
 }
